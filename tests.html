@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тесты — Внутри себя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Внутри себя, главная">
+        <img src="assets/images/logo.png" alt="Логотип Внутри себя" class="brand-logo" />
+        <span class="brand-name">Внутри себя</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a class="active" href="tests.html">Тесты</a>
+        <a href="diary.html">Дневник</a>
+        <a href="about.html">О проекте</a>
+        <a href="ai.html">ИИ-поддержка</a>
+        <a href="profile.html">Профиль</a>
+      </nav>
+      <div class="nav-actions"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="container narrow">
+        <span class="eyebrow">Тесты</span>
+        <h1>Четыре актуальных теста для старта</h1>
+        <p>Здесь есть популярный профиль личности Big Five и ещё три теста про давление, самоподдержку и перегруз. Анонимный режим видит только базовый результат. Подробная расшифровка хранится в обычном профиле.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container cards-grid test-list-grid">
+        <article class="feature-card glass hover-card accent-lilac" data-test-card data-test-id="big5">
+          <div class="card-topline"><span class="tag">Big Five</span><span class="retake-chip hidden" data-retake-chip>Уже проходили</span></div>
+          <h3>Профиль личности</h3>
+          <p>Короткий тест по пятифакторной модели личности: открытость, организованность, социальная энергия, доброжелательность и чувствительность к стрессу.</p>
+          <p class="test-card-note mini-note" data-test-card-note>Подходит для первого знакомства с собой без театра из ярлыков.</p>
+          <a href="test.html?id=big5" class="btn btn-primary small-btn" data-test-link>Пройти тест</a>
+        </article>
+        <article class="feature-card glass hover-card accent-blue" data-test-card data-test-id="stress">
+          <div class="card-topline"><span class="tag">Стресс</span><span class="retake-chip hidden" data-retake-chip>Уже проходили</span></div>
+          <h3>Что с тобой происходит под давлением</h3>
+          <p>Покажет, что включается у тебя чаще: избегание, контроль, острая чувствительность или самокритика.</p>
+          <p class="test-card-note mini-note" data-test-card-note>Нужен, если хочется понять не характер вообще, а свою реакцию на напряжение.</p>
+          <a href="test.html?id=stress" class="btn btn-primary small-btn" data-test-link>Пройти тест</a>
+        </article>
+        <article class="feature-card glass hover-card accent-pink" data-test-card data-test-id="selfsupport">
+          <div class="card-topline"><span class="tag">Самоподдержка</span><span class="retake-chip hidden" data-retake-chip>Уже проходили</span></div>
+          <h3>Как ты обращаешься с собой в трудные дни</h3>
+          <p>Тест о том, поддерживаешь ли ты себя, давишь на себя или исчезаешь для себя, когда становится трудно.</p>
+          <p class="test-card-note mini-note" data-test-card-note>Полезен, если в плохие дни ты становишься к себе особенно жёсткой.</p>
+          <a href="test.html?id=selfsupport" class="btn btn-primary small-btn" data-test-link>Пройти тест</a>
+        </article>
+        <article class="feature-card glass hover-card accent-blue" data-test-card data-test-id="overload">
+          <div class="card-topline"><span class="tag">Ресурс</span><span class="retake-chip hidden" data-retake-chip>Уже проходили</span></div>
+          <h3>Что тебя истощает сейчас</h3>
+          <p>Поможет заметить, откуда идёт перегруз: эмоции, ответственность, хаос или нехватка восстановления.</p>
+          <p class="test-card-note mini-note" data-test-card-note>Хороший вариант, если ты уже устала и хочешь понять от чего именно.</p>
+          <a href="test.html?id=overload" class="btn btn-primary small-btn" data-test-link>Пройти тест</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-brand">Внутри себя</div>
+        <p class="footer-note">Тесты здесь не ставят диагнозы. Они помогают аккуратно заметить свои реакции и потом сохранить подробную расшифровку в профиле.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Подробности для авторизованных профилей</p>
+        <p><span class="current-year"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/tests-page.js"></script>
+</body>
+</html>

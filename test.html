@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тест — Внутри себя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Внутри себя, главная">
+        <img src="assets/images/logo.png" alt="Логотип Внутри себя" class="brand-logo" />
+        <span class="brand-name">Внутри себя</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a class="active" href="tests.html">Тесты</a>
+        <a href="diary.html">Дневник</a>
+        <a href="about.html">О проекте</a>
+        <a href="ai.html">ИИ-поддержка</a>
+        <a href="profile.html">Профиль</a>
+      </nav>
+      <div class="nav-actions"></div>
+    </div>
+  </header>
+
+  <main id="test-root">
+    <section class="section page-hero">
+      <div class="container narrow">
+        <span class="eyebrow" id="test-category">Тест</span>
+        <h1 data-test-title>Тест</h1>
+        <p data-test-description>Описание теста.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container test-layout">
+        <article class="glass test-card reveal-card">
+          <div class="repeat-warning hidden" id="repeat-warning"></div>
+          <div class="meta-row">
+            <strong id="question-index">1 / 1</strong>
+            <span class="mini-note" data-test-hint></span>
+          </div>
+          <div class="progress-track"><div id="progress-bar" class="progress-bar"></div></div>
+          <h2 id="question-title" style="margin-top:18px;">Вопрос</h2>
+          <p id="question-help" class="helper"></p>
+          <div id="answers" class="answer-list"></div>
+          <div class="test-actions">
+            <button class="btn btn-secondary" type="button" id="prev-btn">Назад</button>
+            <button class="btn btn-primary" type="button" id="next-btn">Дальше</button>
+          </div>
+        </article>
+
+        <aside class="glass sidebar-card reveal-card">
+          <span class="kicker">После прохождения</span>
+          <h3>Что будет дальше</h3>
+          <ul class="plain-list">
+            <li>Сразу покажется краткий результат.</li>
+            <li>В обычном профиле откроется подробная расшифровка и история результатов.</li>
+            <li>Если пройти тест повторно, новый результат обновит твою текущую картину в профиле. Старые записи останутся в истории.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-brand">Внутри себя</div>
+        <p class="footer-note">Лучше пройти один тест внимательно, чем пять штук на бегу. Интернет, конечно, мечтает об обратном.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Результаты сохраняются локально</p>
+        <p><span class="current-year"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/tests-data.js"></script>
+  <script src="js/test.js"></script>
+</body>
+</html>

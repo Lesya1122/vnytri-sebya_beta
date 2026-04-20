@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ИИ-поддержка — Внутри себя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Внутри себя, главная">
+        <img src="assets/images/logo.png" alt="Логотип Внутри себя" class="brand-logo" />
+        <span class="brand-name">Внутри себя</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="tests.html">Тесты</a>
+        <a href="diary.html">Дневник</a>
+        <a href="about.html">О проекте</a>
+        <a class="active" href="ai.html">ИИ-поддержка</a>
+        <a href="profile.html">Профиль</a>
+      </nav>
+      <div class="nav-actions"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="container narrow">
+        <span class="eyebrow">ИИ-поддержка</span>
+        <h1>Бережное окно поддержки появится здесь</h1>
+        <p>Пока это честный черновик будущей функции. Здесь будет ИИ, который сможет мягко отвечать на сообщения пользователя, опираясь на его тесты, трекер состояния и записи в дневнике.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container ai-support-layout">
+        <article class="glass profile-card ai-chat-preview">
+          <div class="chat-bubble user-bubble">Мне тяжело, но я не понимаю, из-за чего именно.</div>
+          <div class="chat-bubble ai-bubble">Похоже, в последние записи у тебя часто повторяются усталость и тревога. Начнём с простого: что сейчас ощущается самым тяжёлым?</div>
+          <div class="chat-bubble user-bubble">Наверное, постоянное напряжение и чувство, что я всё не успеваю.</div>
+          <div class="chat-bubble ai-bubble">Тогда я бы сначала посмотрел на перегруз, а не на “недостаточность”. Ты не обязана всё держать в одиночку. Позже сюда можно будет добавить более точный разбор по дневнику и профилю.</div>
+          <div class="ai-placeholder-row">
+            <input class="input" type="text" placeholder="Пока поле неактивно. Скоро здесь будет живая поддержка." disabled>
+            <button class="btn btn-primary" type="button" disabled>Отправить</button>
+          </div>
+        </article>
+
+        <aside class="glass profile-card ai-side-note">
+          <span class="kicker">Как запустить бесплатно</span>
+          <ul class="plain-list">
+            <li>Для хранения данных подойдёт бесплатный тариф Supabase или Firebase.</li>
+            <li>Для ИИ можно использовать Hugging Face через бесплатные кредиты и маленький proxy/backend.</li>
+            <li>Админ-панель сейчас не обязательна. Сначала нужны база, авторизация и рабочая логика профиля.</li>
+            <li>Когда появится база, ИИ сможет читать последние записи дневника и результаты тестов, а не угадывать по воздуху.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-brand">Внутри себя</div>
+        <p class="footer-note">ИИ-поддержка будет вспомогательной функцией. Это не психотерапия и не замена специалиста, просто чтобы никто не начал приписывать сайту священные способности.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Скоро в проекте</p>
+        <p><span class="current-year"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

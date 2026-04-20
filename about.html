@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О проекте — Внутри себя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Внутри себя, главная">
+        <img src="assets/images/logo.png" alt="Логотип Внутри себя" class="brand-logo" />
+        <span class="brand-name">Внутри себя</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="tests.html">Тесты</a>
+        <a href="diary.html">Дневник</a>
+        <a class="active" href="about.html">О проекте</a>
+        <a href="ai.html">ИИ-поддержка</a>
+        <a href="profile.html">Профиль</a>
+      </nav>
+      <div class="nav-actions"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="container narrow">
+        <span class="eyebrow">О проекте</span>
+        <h1>Для тех, кто хочет лучше понимать своё состояние</h1>
+        <p>«Внутри себя» создан для спокойного самонаблюдения: пройти тест, отметить настроение, сохранить чувства, увидеть динамику и постепенно лучше понимать, что с тобой происходит.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container profile-grid">
+        <article class="glass profile-card">
+          <h2>На что нацелен проект</h2>
+          <ul class="plain-list">
+            <li>Помочь заметить свои реакции, привычные сценарии и перегрузы.</li>
+            <li>Дать простой формат для трекера настроения, энергии, стресса и чувств.</li>
+            <li>Собрать в профиле понятную картину: результаты тестов, дневник и динамику изменений.</li>
+            <li>Постепенно добавить ИИ-поддержку, чтобы пользователь получал более бережный разбор своих записей.</li>
+          </ul>
+        </article>
+        <article class="glass profile-card">
+          <h2>Что важно помнить</h2>
+          <ul class="plain-list">
+            <li>Мы не психотерапевты и не медицинский сервис.</li>
+            <li>Тесты и подсказки здесь не являются диагнозом и не заменяют помощь специалиста.</li>
+            <li>Если состояние тяжёлое или кризисное, лучше обращаться за профессиональной поддержкой, а не ждать чуда от сайта.</li>
+            <li>В этой версии проект работает на бесплатном и лёгком уровне: без обязательной подписки и без сложной регистрации.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <article class="steps-card glass">
+          <span class="kicker">Ближайший план</span>
+          <h2>Что будет дальше</h2>
+          <ol class="steps-list">
+            <li>Улучшение тестов и более точные советы по результатам.</li>
+            <li>ИИ-окно поддержки в безопасном бесплатном режиме.</li>
+            <li>Подключение базы данных, чтобы хранить профиль и записи не только в браузере.</li>
+          </ol>
+        </article>
+        <aside class="side-note glass">
+          <span class="kicker">Бесплатный уровень</span>
+          <p>Сейчас проект можно держать на бесплатном хостинге. Для базы данных подойдёт бесплатный тариф Supabase или Firebase. Админ-панель на этом этапе не обязательна: сначала важнее нормальное хранение данных и рабочий пользовательский интерфейс.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-brand">Внутри себя</div>
+        <p class="footer-note">Это пространство для самонаблюдения, а не замена психотерапии. Сайт помогает замечать динамику, но не должен притворяться врачом. И это, представь себе, нормально.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Прототип</p>
+        <p><span class="current-year"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
